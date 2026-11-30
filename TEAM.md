@@ -17,10 +17,10 @@
 
 Mỗi thành viên sao chép mẫu dưới đây và điền phần của mình. Nêu một việc cụ thể bạn đã làm và một điều bạn học được từ ca của nhóm.
 
-### HoVaTen-MSSV
+### NguyenVanHung-2A202603816
 
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
+- **Phần tôi đã đóng góp:** Phụ trách dòng thời gian, câu 1–5 và Thẻ kiểm soát 1 trong `REPORT.md`. Hoàn thiện cột Bảng doanh thu theo kênh và bản cam kết nhóm.
+- **Điều tôi học được:** Lỗi dữ liệu không chỉ nằm ở cách tính. Một phương pháp tạo ra quyết định ảnh hưởng đến người dân cần được kiểm tra cả tính hợp pháp, độ chính xác của dữ liệu và trách nhiệm phê duyệt trước khi vận hành.
 
 
 ### PhamDuyDuc-2A202603611

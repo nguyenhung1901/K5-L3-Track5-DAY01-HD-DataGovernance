@@ -1,6 +1,6 @@
 # Báo cáo nhóm · Mổ xẻ một sự cố
 
-Chép tệp này thành `capstone/<ten-nhom>/REPORT.md` rồi thay mọi dấu "…" bằng nội dung của nhóm. Mỗi kết luận trỏ tới một chi tiết có ngày hoặc nguồn trong hồ sơ. Chấm theo [`Rubric.md`](../../Rubric.md).
+Chép tệp này thành `capstone/<ten-nhom>/REPORT.md` rồi thay mọi dấu "..." bằng nội dung của nhóm. Mỗi kết luận trỏ tới một chi tiết có ngày hoặc nguồn trong hồ sơ. Chấm theo [`Rubric.md`](../../Rubric.md).
 
 - **Nhóm:** HD
 - **Thành viên:** Nguyễn Văn Hùng (2A202603816); Phạm Duy Đức (2A202603611)
@@ -13,9 +13,9 @@ Chép tệp này thành `capstone/<ten-nhom>/REPORT.md` rồi thay mọi dấu "
 
 Người đọc chỉ đọc phần này vẫn phải biết chuyện gì xảy ra và cần làm gì. Đưa kết luận lên đầu, chi tiết để ở dưới.
 
-- **Kết luận:** sự cố xảy ra vì quyết định nào chưa ai ra? …
-- **Con số đáng chú ý nhất:** thiệt hại hoặc độ trễ phát hiện, kèm khoảng ước đoán. …
-- **Đề nghị:** chức danh nào phê duyệt kiểm soát nào, trước ngày nào. …
+- **Kết luận:** Robodebt được triển khai khi chưa có quyết định ngăn việc xác lập nợ chỉ từ thu nhập bình quân, dù phương pháp này thiếu căn cứ pháp lý và không chứng minh được thu nhập thực theo từng kỳ.
+- **Con số đáng chú ý nhất:** Khoảng 381.000 người được hoàn tổng cộng 746 triệu AUD. Chi phí rà soát lại theo giả định của nhóm ở câu 7 khoảng 7,62–60,96 triệu AUD, không phải số liệu thiệt hại thực tế.
+- **Đề nghị:** Secretary, Department of Human Services (DHS) phê duyệt Thẻ kiểm soát 1 trước đợt triển khai tháng 07/2015, nếu áp dụng phương án phòng ngừa ngay từ đầu.
 
 ## Dòng thời gian
 
@@ -85,8 +85,8 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Kho
 
 Kiểm soát nhóm đề cử là "rẻ nhất mà vẫn chặn được sự cố", và lý do (một đoạn ngắn):
 
-…
+Nhóm chọn **Thẻ 1** vì kiểm tra trực tiếp bằng chứng thu nhập theo từng kỳ và phê duyệt pháp lý trước khi thông báo nợ được phát hành. Theo các giả định trong ba thẻ, chi phí vận hành của Thẻ 1 là 5.200 AUD/năm, thấp hơn Thẻ 2 là 10.000 AUD/năm và Thẻ 3 là 14.400 AUD/năm. Đây chỉ là so sánh minh họa, chưa tính chi phí xây dựng ban đầu và chưa có số liệu thực tế để khẳng định mức tiết kiệm.
 
 | Việc cần làm | Chủ trì (một chức danh) | Hạn | Ưu tiên (cao, vừa, thấp) |
 |---|---|---|---|
-| … | … | … | … |
+| Thiết lập bước chặn thông báo nợ khi thiếu chứng cứ thu nhập theo từng kỳ hoặc chưa có phê duyệt pháp lý | Secretary, Department of Human Services (DHS) | Trước đợt triển khai 07/2015 (mốc phòng ngừa giả định) | Cao |
