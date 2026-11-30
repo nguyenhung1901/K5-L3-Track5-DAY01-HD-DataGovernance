@@ -26,10 +26,10 @@ Mỗi thành viên sao chép mẫu dưới đây và điền phần của mình.
 ### PhamDuyDuc-2A202603611
 
 - **Phần tôi đã đóng góp**
-- Phân loại kiểu hỏng, dấu hiệu đo được và tách 3 loại chi phí kèm giả định ở REPORT.md.
-- Thiết kế Thẻ kiểm soát 2 & 3 (kèm ngưỡng, chức danh ký, cơ chế tự động, bằng chứng và so sánh chi phí–rủi ro) ở REPORT.md.
-- Lập cột Bảng dữ liệu chuyến đi và đối chiếu Luật Dữ liệu 60/2024, Luật BVDLCN 91/2025 ở ban-do-vai-tro.md.
+1. Phân loại kiểu hỏng, dấu hiệu đo được và tách 3 loại chi phí kèm giả định ở REPORT.md.
+2. Thiết kế Thẻ kiểm soát 2 & 3 (kèm ngưỡng, chức danh ký, cơ chế tự động, bằng chứng và so sánh chi phí–rủi ro) ở REPORT.md.
+3. Lập cột Bảng dữ liệu chuyến đi và đối chiếu Luật Dữ liệu 60/2024, Luật BVDLCN 91/2025 ở ban-do-vai-tro.md.
 - **Điều tôi học được**
-- Từ cảnh báo đến kiểm soát thực thi: Khi làm câu 6 và Thẻ 2–3, bạn nhận ra điều gì khác giữa có cảnh báo / có chính sách trên giấy với một cổng kiểm soát tự động có ngưỡng đo được, đúng một chức danh ký và log bằng chứng ?
-- Kỷ luật bằng chứng và giả định khi ước lượng thiệt hại: Khi tách 3 loại chi phí ở câu 7 và tính Đáng làm không, bạn thấy việc phân biệt rõ số liệu có nguồn với ước đoán có khoảng và giả định (và tránh tính trùng) quan trọng ở điểm nào?
-- Ranh giới giữa quản trị dữ liệu và quyền riêng tư: Khi đối chiếu Luật 60/2024 và Luật 91/2025 cho bảng dữ liệu chuyến đi, bạn rút ra được gì về việc doanh nghiệp nắm giữ bảng dữ liệu nhưng vẫn bị ràng buộc bởi quyền của chủ thể dữ liệu, và vì sao quyết định chia sẻ dữ liệu không thể giao cho bộ phận kỹ thuật tự xử lý ?
+1. Từ cảnh báo trên giấy đến kiểm soát thực thi: Chính sách dạng văn bản hay cảnh báo qua email/cuộc họp không tự chặn được sự cố vì dễ bị bỏ qua khi không gắn với quyền dừng. Một kiểm soát quản trị dữ liệu có hiệu lực phải chuyển quy tắc thành cổng chặn tự động trong hệ thống, đáp ứng đủ 4 tiêu chí: có ngưỡng/điều kiện kiểm tra được, gắn đúng một chức danh ký duyệt, chạy tự động thay vì dựa vào nhắc nhở thủ công, và để lại bằng chứng (log, bản ghi phê duyệt) để truy vết.
+2. Kỷ luật bằng chứng và giả định khi ước lượng thiệt hại: Khi tách thiệt hại thành 3 loại (trực tiếp, làm lại, cơ hội bị lỡ) và cân nhắc kiểm soát có đáng làm không (chi phí × số lần chạy so với xác suất × thiệt hại), cần phân biệt rõ số liệu có nguồn với ước đoán. Mọi con số ước đoán phải đi kèm khoảng giá trị và giả định đầu vào minh bạch, đồng thời kiểm tra ranh giới giữa các khoản để không tính trùng cùng một thiệt hại.
+3. Ranh giới giữa quản trị dữ liệu, vai trò kỹ thuật và quyền riêng tư: Tổ chức tạo lập và lưu giữ dữ liệu không đồng nghĩa được tùy ý khai thác hay chia sẻ dữ liệu có thông tin cá nhân: cần tách bạch vai trò quản trị nội bộ (Owner / Steward / Custodian / Consumer) với thuật ngữ pháp lý theo Luật Dữ liệu 60/2024 và Luật BVDLCN 91/2025 (trong đó người dùng là chủ thể dữ liệu, không phải vai trò quản trị). Bộ phận kỹ thuật (Custodian) chỉ thực thi vận hành (Management), còn quyền quyết định mục đích sử dụng và chia sẻ dữ liệu thuộc về quản trị (Governance) do một chức danh Owner phía nghiệp vụ phê duyệt và chịu trách nhiệm giải trình.
